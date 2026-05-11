@@ -18,4 +18,6 @@
 
 ### Тестирование
 
-![Uploading Снимок экрана 2026-05-11 235031.png…]()
+<img width="780" height="515" alt="Снимок экрана 2026-05-11 235031" src="https://github.com/user-attachments/assets/96c40224-1ecf-4632-95bd-197ee53b849c" />
+
+<img width="239" height="144" alt="Снимок экрана 2026-05-11 235045" src="https://github.com/user-attachments/assets/bf0932e2-d122-43ea-b22f-d51cc0a4d5a3" />
