@@ -1,0 +1,64 @@
+﻿<Window x:Class="WpfApp1.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp1"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="570" Width="800">
+    <Grid Margin="10">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+
+        <GroupBox Header="Первая точка" Margin="0,0,0,10">
+            <StackPanel Margin="10">
+
+                <TextBlock Text="X:"/>
+                <TextBox x:Name="txtX"/>
+
+                <TextBlock Text="Y:" Margin="0,10,0,0"/>
+                <TextBox x:Name="txtY"/>
+
+            </StackPanel>
+        </GroupBox>
+
+
+        <GroupBox Header="Вторая точка"
+                  Grid.Row="1"
+                  Margin="0,0,0,10">
+
+            <StackPanel Margin="10">
+
+                <TextBlock Text="X1:"/>
+                <TextBox x:Name="txtX1"/>
+
+                <TextBlock Text="Y1:" Margin="0,10,0,0"/>
+                <TextBox x:Name="txtY1"/>
+
+            </StackPanel>
+        </GroupBox>
+
+
+        <Button Grid.Row="2"
+                Height="35"
+                Content="Выполнить операции"
+                Click="Button_Click"/>
+
+
+        <TextBox Grid.Row="3"
+                 x:Name="txtResult"
+                 Margin="0,10,0,0"
+                 AcceptsReturn="True"
+                 VerticalScrollBarVisibility="Auto"
+                 TextWrapping="Wrap"
+                 IsReadOnly="True"/>
+        <Image x:Name="kot" HorizontalAlignment="Left" Height="171" Visibility="Hidden" Margin="548,32,0,0" Grid.Row="3" VerticalAlignment="Top" Width="212" Source="/12bc05428e021ff6b5a9320c719a192d.jpg"/>
+
+    </Grid>
+</Window>
